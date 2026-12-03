@@ -46,7 +46,7 @@ Create:
 Copy `local.properties.example` to `local.properties` and fill in:
 
 ```properties
-sdk.dir=C:\\Users\\gangi\\AppData\\Local\\Android\\Sdk
+sdk.dir=C:\\Users\\YOUR_USERNAME\\AppData\\Local\\Android\\Sdk
 MAPBOX_ACCESS_TOKEN=your_public_pk_token
 MAPBOX_DOWNLOADS_TOKEN=your_secret_sk_downloads_token
 ```
