@@ -1,0 +1,13 @@
+# Copy this file to local.properties. Never commit the real file.
+# Android SDK path. Use the path for your own machine:
+#   Windows: C:\\Users\\YOUR_USERNAME\\AppData\\Local\\Android\\Sdk
+#   macOS:   /Users/YOUR_USERNAME/Library/Android/sdk
+#   Linux:   /home/YOUR_USERNAME/Android/Sdk
+sdk.dir=C:\\Users\\YOUR_USERNAME\\AppData\\Local\\Android\\Sdk
+
+# Public token used by the Android app. It normally starts with pk.
+MAPBOX_ACCESS_TOKEN=replace_with_public_mapbox_token
+
+# Secret token used only by Gradle to download Mapbox SDK artifacts.
+# Create it with the DOWNLOADS:READ scope. It normally starts with sk.
+MAPBOX_DOWNLOADS_TOKEN=replace_with_secret_downloads_token

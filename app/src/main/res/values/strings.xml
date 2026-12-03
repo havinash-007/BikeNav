@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name" translatable="false">BikeNav</string>
+    <string name="search">Where to?</string>
+    <string name="start_navigation">Start navigation</string>
+    <string name="stop_navigation">Stop</string>
+    <string name="mute">Mute</string>
+    <string name="unmute">Unmute</string>
+    <string name="recenter">Recenter</string>
+    <string name="overview">Overview</string>
+    <string name="offline_regions">Offline</string>
+    <string name="pair_remote">iPhone remote</string>
+    <string name="waiting_gps">Waiting for GPS</string>
+    <string name="speed_unit" translatable="false">km/h</string>
+    <string name="notification_channel">Navigation</string>
+    <string name="notification_text">BikeNav navigation and iPhone remote are active</string>
+    <string name="location_rationale">BikeNav needs your location for turn-by-turn guidance and speed. Location is used while the navigation service is active.</string>
+</resources>

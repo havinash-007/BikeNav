@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="ink">#111815</color>
+    <color name="surface">#1A231F</color>
+    <color name="surface_raised">#24312A</color>
+    <color name="text_primary">#F4F7F5</color>
+    <color name="text_secondary">#B7C3BB</color>
+    <color name="accent">#C7F464</color>
+    <color name="accent_ink">#17200E</color>
+    <color name="outline">#3B4A41</color>
+    <color name="connected">#6EE7A0</color>
+    <color name="warning">#F2C94C</color>
+    <color name="error">#FFB4AB</color>
+</resources>

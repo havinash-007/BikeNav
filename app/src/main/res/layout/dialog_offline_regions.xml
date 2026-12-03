@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent" android:layout_height="match_parent"
+    android:orientation="vertical" android:background="@color/surface" android:padding="24dp">
+    <TextView android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:text="Offline regions" android:textColor="@color/text_primary"
+        android:textSize="24sp" android:textStyle="bold" />
+    <TextView android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:layout_marginTop="8dp" android:textColor="@color/text_secondary" android:textSize="14sp"
+        android:text="Downloads the visible area, day and night styles, map tiles and driving navigation tiles. Zoom to about 25 km across or less. Use Wi-Fi and allow enough storage. Live traffic and online search are not available offline." />
+    <EditText android:id="@+id/regionName" android:layout_width="match_parent"
+        android:layout_height="56dp" android:layout_marginTop="16dp" android:hint="Region name…"
+        android:textColorHint="@color/text_secondary" android:textColor="@color/text_primary"
+        android:textSize="18sp" android:inputType="text" android:maxLength="60"
+        android:importantForAutofill="no" />
+    <Button android:id="@+id/downloadRegion" android:layout_width="match_parent"
+        android:layout_height="48dp" android:layout_marginTop="8dp" android:text="Download visible area" />
+    <androidx.recyclerview.widget.RecyclerView android:id="@+id/offlineRegions"
+        android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1"
+        android:layout_marginTop="8dp" android:overScrollMode="never" />
+</LinearLayout>

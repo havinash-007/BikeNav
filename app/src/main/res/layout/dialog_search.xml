@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent" android:layout_height="match_parent"
+    android:orientation="vertical" android:background="@color/surface" android:padding="24dp">
+    <TextView android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:text="Choose destination" android:textColor="@color/text_primary"
+        android:textSize="24sp" android:textStyle="bold" />
+    <EditText android:id="@+id/searchInput" android:layout_width="match_parent"
+        android:layout_height="56dp" android:layout_marginTop="16dp"
+        android:hint="Place or address…" android:textColorHint="@color/text_secondary"
+        android:textColor="@color/text_primary" android:textSize="18sp"
+        android:inputType="text" android:maxLength="256" android:imeOptions="actionSearch"
+        android:autofillHints="" android:importantForAutofill="no" />
+    <TextView android:id="@+id/searchHint" android:layout_width="match_parent"
+        android:layout_height="wrap_content" android:layout_marginTop="8dp"
+        android:textColor="@color/text_secondary" android:textSize="14sp" />
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:orientation="horizontal" android:layout_marginTop="8dp">
+        <com.google.android.material.switchmaterial.SwitchMaterial
+            android:id="@+id/avoidHighways" android:layout_width="0dp" android:layout_weight="1"
+            android:layout_height="48dp" android:text="Avoid highways"
+            android:textColor="@color/text_primary" android:textSize="16sp" />
+        <com.google.android.material.switchmaterial.SwitchMaterial
+            android:id="@+id/avoidTolls" android:layout_width="0dp" android:layout_weight="1"
+            android:layout_height="48dp" android:text="Avoid tolls"
+            android:textColor="@color/text_primary" android:textSize="16sp" />
+    </LinearLayout>
+    <TextView android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:text="Avoidance is best effort. Review every route. Mapbox uses a driving graph, not motorcycle-specific restrictions."
+        android:textColor="@color/text_secondary" android:textSize="14sp" />
+    <androidx.recyclerview.widget.RecyclerView android:id="@+id/searchResults"
+        android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1"
+        android:layout_marginTop="8dp" android:clipToPadding="false"
+        android:paddingBottom="24dp" android:overScrollMode="never" />
+</LinearLayout>
